@@ -10,6 +10,8 @@ Compilation of Resources for this project
 
 [Ethereum Tutorials](https://ethereum.org/en/developers/tutorials/)
 
+[Ethereum Classic](https://ethereumclassic.org/guides/development)
+
 
 ## Template
 
